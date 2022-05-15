@@ -20,6 +20,14 @@ void	ft_putchar(char c)
 {
 		write (1, &c, 1);
 }
+
+/*
+int main()
+
+{
+	ft_putchar('a');
+}
+*/
 ```
 ## Ex01
 ### ft_print_alphabet.c
@@ -49,6 +57,14 @@ void	ft_print_alphabet(void)
 		letter++;
 	}
 }
+
+/*
+int main()
+
+{
+	ft_print_alphabet();
+}
+*/
 ```
 
 ## Ex02 
@@ -80,6 +96,14 @@ void	ft_print_reverse_alphabet(void)
 			reverseletter--;
 	}
 }
+
+/*
+int main()
+
+{
+	ft_print_reverse_alphabet();
+}
+*/
 ```
 
 ## Ex03 
@@ -111,6 +135,14 @@ void	ft_print_numbers(void)
 		x++;
 	}
 }
+
+/*
+int main()
+
+{
+	ft_print_numbers();
+}
+*/
 ```
 ## Ex04 
 ### ft_is_negative.c
@@ -141,6 +173,15 @@ void	ft_is_negative(int n)
 		write (1, "N", 1);
 	}
 }
+
+/*
+int main()
+
+{
+	ft_is_negative(7);
+	ft_is_negative(-3);
+}
+*/
 ```
 ## Ex05 
 ### ft_print_comb.c
@@ -187,4 +228,13 @@ void	ft_print_comb(void)
 		a++;
 	}
 }
+
+
+/*
+int main()
+
+{
+	ft_print_comb();
+}
+*/
 ```
