@@ -1,3 +1,7 @@
+<p align=right>January C Piscine 2022 -- 42 | Adelaide<br>kbrice</p><br>
+<b>Note:</b><br>
+'//' precedes every comment made within the code
+
 ## Ex00
 ### ft_putchar.c
 ```
@@ -18,7 +22,7 @@
 void	ft_putchar(char c)
 
 {
-		write (1, &c, 1);
+		write (1, &c, 1); // write(fd, address, bytes)
 }
 
 /*
