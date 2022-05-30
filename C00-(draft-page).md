@@ -1,6 +1,4 @@
 <p align=right>January C Piscine 2022 -- 42 | Adelaide<br>kbrice</p><br>
-<b>Note:</b><br>
-'//' precedes every comment made within the code
 
 ## Ex00
 ### ft_putchar.c
@@ -22,7 +20,7 @@
 void	ft_putchar(char c)
 
 {
-		write (1, &c, 1); // write(fd, address, bytes)
+		write (1, &c, 1);
 }
 
 /*
@@ -33,6 +31,37 @@ int main()
 }
 */
 ```
+#### Headers:
+<stdio.h> = Standard Input Output
+<unistd.h> = Unix Standard
+
+#### void prototype
+The void prototype doesn't return a value and can only be used with stand-alone statements.
+
+Function call syntax:<br>
+* FunctionName(actual parameter list);<br>
+* FunctionName();
+
+#### write() system call 
+write(fd, buf, nbytes) // fd = file descriptor, buf = buffer, nbytes = number of bytes.
+| File Descriptor No.     | Explanation   |
+| ----  | ---- |
+|   0   |   Represents standard input   |
+|   1   |   Represents standard output   |
+|   2   |   Represents standard error   |
+
+Resource on File Descriptors: [IBM](https://www.ibm.com/docs/en/aix/7.1?topic=volumes-using-file-descriptors)
+
+/* */ = multi-line comments
+
+#### int main() 
+Executable program.<br>
+
+#### return (0);
+It is used when the void return type is used with the function. It is not mandatory to add a 'return 0' statement to the function which doesn't return any value, the compiler adds it virtually.
+
+<hr>
+
 ## Ex01
 ### ft_print_alphabet.c
 ```
