@@ -1,16 +1,17 @@
 Welcome to my 42-Piscine wiki 👋 
 
-The following pages cover all of the projects I completed during the 42 C Piscine. All code files abide by The Norm (Version 3).
+The following pages cover all of the projects I completed during the 42 C Piscine. All code files abide by The Norm (Version 3).<br>
+Projects submitted during the 42 Piscine must have at least a 50% pass rate to be submitted successfully.
 
 Project List: 
 
-- [C00](https://github.com/kaseypsbrice/42-Piscine/wiki/C00-(draft-page))
-- [C01]()
-- [C02]()
-- [C03]()
-- [C04]()
-- [C05]()
-- [C06]()
-- [C07](https://github.com/kaseypsbrice/42-Piscine/wiki/C07-(draft-page))
+- [C00](https://github.com/kaseypsbrice/42-Piscine/wiki/C00-(draft-page)) - 60% Ex00-05 | Pass ✅ 
+- [C01]() - 60% Ex00-05 | Pass ✅ 
+- [C02]() - 50% Ex00-05 | Pass ✅ 
+- [C03]() - 50% Ex00-05 | Pass ✅ 
+- [C04]() - 50% Ex00-05 | Pass ✅ 
+- [C05]() - 40% Ex00-05 | Fail &nbsp; ❌ 
+- [C06]() - 70% Ex00-05 | Pass ✅ 
+- [C07](https://github.com/kaseypsbrice/42-Piscine/wiki/C07-(draft-page)) - 60% Ex00-05 | Pass ✅ 
 
-I will be creating more wikis related to the 42 curriculum soon!
+--[ This wiki is a work in progress ]--
