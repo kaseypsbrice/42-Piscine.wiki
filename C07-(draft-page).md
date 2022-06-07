@@ -46,6 +46,9 @@ int	main(void)
 */
 ```
 
+#### malloc
+> The C library function void *malloc(size_t size) allocates the requested memory and returns a pointer to it.<br> This function returns a pointer to the allocated memory, or NULL if the request fails.
+
 <hr>
 
 ## Ex01
@@ -94,8 +97,11 @@ int	main(void)
 	printf("%d\n", *ft_range(min, max));
 }
 */
-
 ```
+> Create a function ft_range which returns an array of ints. This int array should contain all values between min and max.
+
+[malloc(sizeof(int))](https://stackoverflow.com/questions/15222774/mallocsizeofint-vs-mallocsizeofint-vs-int-mallocsizeofint) means you are allocating space off the heap to store an int. You are reserving as many bytes as an int requires.<br><br>
+malloc(sizeof(int) * (max - min)); // a block of memory the size of an integer(filled with this variable type) x (max - min) to create the length which includes all values between min and max.
 
 <hr>
 
@@ -126,7 +132,7 @@ int	*ft_range(int min, int max)
 	if (min >= max)
 		return (0);
 	i = 0;
-	res = (int *) malloc (sizeof(int) * (max - min));
+	res = (int *)malloc (sizeof(int) * (max - min));
 	while (i < max - min)
 	{
 		res[i] = i + min;
@@ -163,6 +169,10 @@ int	main(void)
 }
 */
 ```
+
+(array type specified *)malloc(sizeof(int) * length); // reminder that malloc is a void type function. Specifying a variable type is known as [typecasting](https://www.tutorialspoint.com/cprogramming/c_type_casting.htm). While it isn't required to do typecasting for this project, you'll find it'll be useful for future 42 projects such as [libft](https://github.com/kaseypsbrice/42-Cursus/tree/main/Libft) when dealing with other functions.
+
+> In C, you don’t have to typecast the pointer value returned by malloc (or other functions in its family), as long as you’re storing it into a pointer variable (or argument). C will implicitly cast the void pointer to whatever type of pointer you’re assigning into.<br> However, some coding standards want you to explicitly perform the cast in C anyway, to clearly document what’s going on, and to keep the source code forward-compatible with C++, if there are plans to port the code to C++ in the future.
 
 <hr>
 
