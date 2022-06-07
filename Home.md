@@ -14,4 +14,6 @@ Project List:
 - [C06]() - 70% Ex00-05 | Pass ✅ 
 - [C07](https://github.com/kaseypsbrice/42-Piscine/wiki/C07-(draft-page)) - 60% Ex00-05 | Pass ✅ 
 
+Comments and explanations will be included below each code exercise.
+
 **--[ This wiki is a work in progress ]--**
