@@ -1,6 +1,6 @@
 Welcome to my 42-Piscine wiki 👋 
 
-The following pages cover all of the projects I completed during the 42 C Piscine. All code files abide by The Norm (Version 3).<br>
+The following pages cover all of the projects I completed during the C Piscine during Jan-Feb at 42 Adelaide in 2022.<br> All code files abide by The Norm (Version 3).<br>
 Projects submitted during the 42 Piscine must have at least a 50% pass rate to be submitted successfully.
 
 Project List: 
